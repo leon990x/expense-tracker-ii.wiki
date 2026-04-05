@@ -1,5 +1,7 @@
 # Documentation
 
+**Version:** 2026.04.04.0.0
+
 ## Dashboards
 - [Budget Dashboard](Dashboards-BudgetDashboard)
 - [Expense Dashboard](Dashboards-ExpenseDashboard)
