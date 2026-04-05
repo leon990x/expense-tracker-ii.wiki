@@ -1,29 +1,24 @@
 # Documentation
 
 ## Dashboards
-
-- `Dashboards/BudgetDashboard.md`
-- `Dashboards/ExpenseDashboard.md`
+- [Budget Dashboard](Dashboards/BudgetDashboard)
+- [Expense Dashboard](Dashboards/ExpenseDashboard)
 
 ## Components
-
-- `Components/AppNavigation.md`
-- `Components/BudgetCard.md`
-- `Components/ExpenseForm.md`
-- `Components/SummaryTile.md`
+- [App Navigation](Components/AppNavigation)
+- [Budget Card](Components/BudgetCard)
+- [Expense Form](Components/ExpenseForm)
+- [Summary Tile](Components/SummaryTile)
 
 ## App
-
-- `App/RootLayout.md`
-- `App/HomePage.md`
-- `App/BudgetPage.md`
+- [Budget Page](App/BudgetPage)
+- [Home Page](App/HomePage)
+- [Root Layout](App/RootLayout)
 
 ## Data
-
-- `Data/Actions.md`
-- `Data/SQLite.md`
+- [Actions](Data/Actions)
+- [SQLite](Data/SQLite)
 
 ## Types
-
-- `Types/Expense.md`
-- `Types/Budget.md`
+- [Budget](Types/Budget)
+- [Expense](Types/Expense)
