@@ -1,9 +1,10 @@
 # Sections
 - [Home](Home)
 
-## Dashboards
-- [Budget Dashboard](Dashboards-BudgetDashboard)
-- [Expense Dashboard](Dashboards-ExpenseDashboard)
+## App
+- [Budget Page](App-BudgetPage)
+- [Home Page](App-HomePage)
+- [Root Layout](App-RootLayout)
 
 ## Components
 - [App Navigation](Components-AppNavigation)
@@ -11,10 +12,9 @@
 - [Expense Form](Components-ExpenseForm)
 - [Summary Tile](Components-SummaryTile)
 
-## App
-- [Budget Page](App-BudgetPage)
-- [Home Page](App-HomePage)
-- [Root Layout](App-RootLayout)
+## Dashboards
+- [Budget Dashboard](Dashboards-BudgetDashboard)
+- [Expense Dashboard](Dashboards-ExpenseDashboard)
 
 ## Data
 - [Actions](Data-Actions)
