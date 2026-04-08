@@ -1,26 +1,35 @@
-# Documentation
+# DollarVis — Wiki Home
 
-**Version:** 2026.04.06.0.2
+**DollarVis** is a Next.js expense-tracking dashboard that lets you log expenses, set per-category budget limits, and view spending summaries across daily, weekly, and monthly timeframes — all with optimistic UI and no full-page reloads.
 
-## App
-- [Budget Page](App-BudgetPage)
-- [Home Page](App-HomePage)
-- [Root Layout](App-RootLayout)
+## Pages
 
-## Components
-- [App Navigation](Components-AppNavigation)
-- [Budget Card](Components-BudgetCard)
-- [Expense Form](Components-ExpenseForm)
-- [Summary Tile](Components-SummaryTile)
+| Route | Description |
+|---|---|
+| `/` | Expense dashboard — add, edit, delete expenses; view summaries by timeframe |
+| `/budget` | Budget dashboard — compare spending against per-category limits |
 
 ## Dashboards
-- [Budget Dashboard](Dashboards-BudgetDashboard)
-- [Expense Dashboard](Dashboards-ExpenseDashboard)
 
-## Data
-- [Actions](Data-Actions)
-- [SQLite](Data-SQLite)
+- [ExpenseDashboard](ExpenseDashboard) — summary tiles with inline expense management and optimistic updates
+- [BudgetDashboard](BudgetDashboard) — daily / weekly / monthly budget-vs-spent breakdown
 
-## Types
-- [Budget](Types-Budget)
-- [Expense](Types-Expense)
+## Tech Stack
+
+- **Framework**: Next.js 14+ (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Data**: Local JSON / SQLite file storage (no external database)
+- **Mutations**: Server Actions with `revalidatePath` for instant UI refresh
+
+## Project Layout
+
+```
+/app          Next.js App Router pages (Home, Budget)
+/components   UI components (SummaryTile, ExpenseForm, BudgetCard, …)
+/lib          Server actions and data helpers
+/types        TypeScript interfaces (Expense, Category, Budget)
+/data         Local data store
+/wiki         Source files for this wiki
+```
