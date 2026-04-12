@@ -1,11 +1,7 @@
-# Business Rules
+# Business Rules — Index
 
-This page indexes all Business Rules source documents found in the repository.
+All business rules wiki pages generated from source documentation.
 
-| Page | Source |
+| Wiki Page | Source |
 |---|---|
-| [docs-Business-Rules](docs-Business-Rules) | `src/components/docs/BUSINESS-RULES.md` |
-
----
-
-*See also: [Technical-Notes](Technical-Notes) · [Home](Home)*
+| [AppNavDocs — Business Rules](AppNavDocs-Business-Rules.md) | `src/components/AppNavDocs/BUSINESS-RULES.md` |

@@ -1,11 +1,8 @@
-# Technical Notes
+# Technical Notes — Index
 
-This page indexes all Technical Notes source documents found in the repository.
+All technical notes wiki pages generated from source documentation.
 
-| Page | Source |
+| Wiki Page | Source |
 |---|---|
-| [docs-Technical-Notes](docs-Technical-Notes) | `src/components/docs/TECHNICAL-NOTES.md` |
 
----
-
-*See also: [Business-Rules](Business-Rules) · [Home](Home)*
+> No technical notes wiki pages have been generated yet.

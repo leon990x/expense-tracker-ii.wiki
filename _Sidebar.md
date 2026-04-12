@@ -1,5 +1,6 @@
 ## Wiki
 
+- [AppNavDocs-Business-Rules](AppNavDocs-Business-Rules)
 - [BudgetDashboard](BudgetDashboard)
 - [Business-Rules](Business-Rules)
 - [Categories](Categories)
